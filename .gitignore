@@ -9,3 +9,5 @@ work/
 report.html
 page_*.png
 !.github/**
+
+!docs/page-*.png
