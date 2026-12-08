@@ -56,6 +56,19 @@ C:\Users\<用户名>\.workbuddy\skills\essay-coach-report\
 
 确保 `SKILL.md` 位于 `essay-coach-report/` 这一层（不要多套一层文件夹）。重启 WorkBuddy 后在「设置 → 技能 → 已安装」中确认出现即可。
 
+### 作为 Codex Skill
+
+Codex 使用相同的开放技能格式（`SKILL.md + scripts/ + references/ + assets/`），把整个目录放到：
+
+```
+用户级：~/.agents/skills/essay-coach-report/
+项目级：<仓库>/.agents/skills/essay-coach-report/
+```
+
+重启 Codex 后，用 `/skills` 选择 `essay-coach-report`，或在提示词里输入 `$essay-coach-report` 显式调用；由于 `description` 已写明触发场景，也可以直接描述任务让它自动选择。
+
+> `SKILL.md` 里提到的 `present_files`、工作日志等是 WorkBuddy 环境特有的工具/约定，在 Codex 中忽略即可，不影响核心流程（OCR → 生成 JSON → 渲染 PDF）。脚本本身与运行环境无关。
+
 ### 作为独立脚本
 
 克隆仓库后直接调用：
